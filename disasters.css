@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-image: url(https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0yODMtYWRqLTAxM18yLmpwZw.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.header {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.website {
+    font-size: 60px;
+    font-weight: bold;
+}
+.tagline {
+    font-style: italic;
+    margin-top: 10px;
+    font-size: 16px;
+}
+.nav {
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    padding: 10px 0;
+    margin-top: 30px;
+    gap: 40px;
+}
+.nav-item {
+    font-weight: bold;
+    margin: 0 40px;
+    cursor: pointer;
+    padding: 0 20px;
+    color: black;
+    text-decoration: none;
+}
+.nav-item:hover {
+    color: skyblue; 
+    text-decoration: underline; 
+    transition: color 0.3s, text-decoration 0.3s; 
+}
+.active {
+    color: hotpink;
+}
+.content {
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 60px;
+}
+.content2{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 60px;
+}
+
+.lead1 {
+    width: 55%;
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-top: 30px;
+}
+.lead2{
+    width: 55%;
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-top: 30px;
+}
+
+.image1 {
+    width: 40%;
+    text-align: center;
+    margin-top: 10px;
+    
+}
+.image2{
+    width: 40%;
+    text-align: center;
+}
+
+
+
+.img {
+    width: 100%;
+    height: 220px;
+    border: 1px solid black;
+    position: relative;
+    background-image: url(https://media.assettype.com/sunstar%2F2025-10-01%2F12a306wt%2FCebu-earthquake-1.jpg?rect=0%2C102%2C750%2C281&w=480&auto=format%2Ccompress&fit=max);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.img2{
+    width: 100%;
+    height: 220px;
+    border: 1px solid black;
+    position: relative;
+    background-image: url(https://businessmirror.com.ph/wp-content/uploads/2025/07/top04-073125.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.headline-link1{
+    margin-top: 10px;
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+}
+.headline-link1:hover {
+    text-decoration: underline;
+    transition: color 0.3s, text-decoration 0.3s;
+    color: green;
+}
+.headline-link2{
+    margin-top: 10px;
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+}
+.headline-link2:hover {
+    text-decoration: underline;
+    transition: color 0.3s, text-decoration 0.3s;
+    color: green;
+}
+.bottom-caption {
+    margin: 20px 60px;
+    font-size: 12px;
+}
